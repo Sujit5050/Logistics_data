@@ -1,0 +1,51 @@
+CountryKey,CountryCode,CountryName,Region
+1,US,United States,Americas
+2,CA,Canada,Americas
+3,MX,Mexico,Americas
+4,FR,France,Europe
+5,DE,Germany,Europe
+6,CN,China,Asia
+7,JP,Japan,Asia
+8,IN,India,Asia
+9,AU,Australia,Oceania
+10,BR,Brazil,Americas
+11,GB,United Kingdom,Europe
+12,RU,Russia,Europe
+13,ZA,South Africa,Africa
+14,EG,Egypt,Africa
+15,NG,Nigeria,Africa
+16,KR,South Korea,Asia
+17,IT,Italy,Europe
+18,ES,Spain,Europe
+19,SE,Sweden,Europe
+20,NO,Norway,Europe
+21,NL,Netherlands,Europe
+22,CH,Switzerland,Europe
+23,BE,Belgium,Europe
+24,AT,Austria,Europe
+25,PL,Poland,Europe
+26,TR,Turkey,Asia
+27,SA,Saudi Arabia,Asia
+28,AE,United Arab Emirates,Asia
+29,AR,Argentina,Americas
+30,CL,Chile,Americas
+31,CO,Colombia,Americas
+32,PE,Peru,Americas
+33,VE,Venezuela,Americas
+34,TH,Thailand,Asia
+35,MY,Malaysia,Asia
+36,SG,Singapore,Asia
+37,ID,Indonesia,Asia
+38,PH,Philippines,Asia
+39,VN,Vietnam,Asia
+40,NZ,New Zealand,Oceania
+41,FJ,Fiji,Oceania
+42,PG,Papua New Guinea,Oceania
+43,IE,Ireland,Europe
+44,PT,Portugal,Europe
+45,GR,Greece,Europe
+46,CZ,Czech Republic,Europe
+47,HU,Hungary,Europe
+48,DK,Denmark,Europe
+49,FI,Finland,Europe
+50,RO,Romania,Europe

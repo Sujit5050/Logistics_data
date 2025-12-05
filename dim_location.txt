@@ -1,0 +1,21 @@
+LocationKey,LocationCode,LocationName,City,StateProvince,CountryKey,CountryName,Region
+1,NYC,New York City,New York,NY,1,United States,Americas
+2,LAX,Los Angeles,Los Angeles,CA,1,United States,Americas
+3,CHI,Chicago,Chicago,IL,1,United States,Americas
+4,HOU,Houston,Houston,TX,1,United States,Americas
+5,PHX,Phoenix,Phoenix,AZ,1,United States,Americas
+6,LDN,London,London,,11,United Kingdom,Europe
+7,PAR,Paris,Paris,,4,France,Europe
+8,BER,Berlin,Berlin,,5,Germany,Europe
+9,TYO,Tokyo,Tokyo,,7,Japan,Asia
+10,SYD,Sydney,Sydney,,9,Australia,Oceania
+11,TOR,Toronto,Toronto,,2,Canada,Americas
+12,MEX,Mexico City,Mexico City,,3,Mexico,Americas
+13,MUM,Mumbai,Mumbai,,8,India,Asia
+14,DEL,Delhi,Delhi,,8,India,Asia
+15,SAO,Sao Paulo,Sao Paulo,,10,Brazil,Americas
+16,CPT,Cape Town,Cape Town,,13,South Africa,Africa
+17,AMS,Amsterdam,Amsterdam,,21,Netherlands,Europe
+18,MAD,Madrid,Madrid,,18,Spain,Europe
+19,ROM,Rome,Rome,,17,Italy,Europe
+20,IST,Istanbul,Istanbul,,26,Turkey,Asia

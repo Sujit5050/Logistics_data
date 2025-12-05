@@ -1,0 +1,21 @@
+EmployeeKey,EmployeeCode,FirstName,LastName,Title,Department,LocationKey,LocationName,CountryKey,CountryName
+1,E001,John,Doe,Manager,Sales,1,New York City,1,United States
+2,E002,Jane,Smith,Analyst,Finance,2,Los Angeles,1,United States
+3,E003,Michael,Johnson,Developer,IT,3,Chicago,1,United States
+4,E004,Emily,Davis,Designer,Marketing,4,Houston,1,United States
+5,E005,David,Wilson,Engineer,Engineering,5,Phoenix,1,United States
+6,E006,Sarah,Martinez,Consultant,Consulting,6,London,11,United Kingdom
+7,E007,James,Brown,Director,Operations,7,Paris,4,France
+8,E008,Linda,Garcia,Coordinator,HR,8,Berlin,5,Germany
+9,E009,Robert,Miller,Technician,Support,9,Tokyo,7,Japan
+10,E010,Mary,Martinez,Specialist,Customer Service,10,Sydney,9,Australia
+11,E011,Oliver,King,Supervisor,Operations,11,Toronto,2,Canada
+12,E012,Ava,Lopez,Engineer,Engineering,12,Mexico City,3,Mexico
+13,E013,Noah,White,Developer,IT,13,Mumbai,8,India
+14,E014,Emma,Harris,Analyst,Finance,14,Delhi,8,India
+15,E015,William,Clark,Manager,Logistics,15,Sao Paulo,10,Brazil
+16,E016,Sophia,Young,Consultant,Consulting,16,Cape Town,13,South Africa
+17,E017,Elijah,Allen,Engineer,Engineering,17,Amsterdam,21,Netherlands
+18,E018,Isabella,Scott,Designer,Marketing,18,Madrid,18,Spain
+19,E019,Benjamin,Green,Director,Operations,19,Rome,17,Italy
+20,E020,Mia,Baker,Coordinator,HR,20,Istanbul,26,Turkey

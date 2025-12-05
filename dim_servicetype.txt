@@ -1,0 +1,8 @@
+ServiceTypeKey,ServiceCode,ServiceDescription
+1,PRI,Priority Overnight
+2,STD,Standard Overnight
+3,ECO,Economy Shipping
+4,2DY,2-Day Shipping
+5,INT,International Priority
+6,GRD,Ground Shipping
+7,SAM,Same Day Delivery

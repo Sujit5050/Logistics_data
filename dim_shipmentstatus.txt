@@ -1,0 +1,9 @@
+StatusKey,StatusCode,StatusDescription
+1,CRE,Created
+2,PKD,Picked Up
+3,INT,In Transit
+4,OOT,Out for Delivery
+5,DEL,Delivered
+6,RTN,Returned
+7,HLD,On Hold
+8,CAN,Cancelled
